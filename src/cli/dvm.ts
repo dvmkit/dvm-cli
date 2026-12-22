@@ -1,4 +1,10 @@
-import { CREDIT_DRAIN_RAILS, CREDIT_FUND_RAILS, CREDIT_FUNDING_MODES, DvmError } from "@dvmkit/sdk/internal";
+import {
+  CREDIT_DRAIN_RAILS,
+  CREDIT_FUND_RAILS,
+  CREDIT_FUNDING_MODES,
+  DEFAULT_AGENT_MINT_URL,
+  DvmError,
+} from "@dvmkit/sdk/internal";
 import { realpathSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 
@@ -1024,7 +1030,7 @@ Docs:
     )
     .option(
       "--mint <url>",
-      "Mint URL to restore against (repeatable). Defaults to the wallet's configured mints, else Coinos.",
+      `Mint URL to restore against (repeatable). Defaults to the wallet's configured mints, else ${DEFAULT_AGENT_MINT_URL}`,
       collectOption,
       [] as string[]
     )
@@ -1048,7 +1054,7 @@ Docs:
       "--sats",
       "Treat numeric input as sats (Cashu only; default: fiat if a currency symbol/code is present — $5, £5, 5eur — else sats)"
     )
-    .option("--mint <url>", "Cashu mint URL (default: configured mint, or Coinos)")
+    .option("--mint <url>", `Cashu mint URL (default: configured mint, or ${DEFAULT_AGENT_MINT_URL})`)
     .option("--timeout <sec>", "Override DVM_FUND_TIMEOUT_SEC (default 600s)")
     .option(
       "--no-wait",

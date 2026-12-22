@@ -4,7 +4,7 @@
 
 ### Dependencies
 
-* Pin `@dvmkit/sdk` to 0.46.0.
+* Pin `@dvmkit/sdk` to 0.46.2, which makes `https://mint.macadamia.cash` the default Cashu mint for a wallet with no configured mints.
 
 ### Features
 
