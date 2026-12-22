@@ -9,13 +9,8 @@ export interface MintRecommendation {
 
 export const RECOMMENDED_MINTS: MintRecommendation[] = [
   {
-    name: "Coinos",
-    description: "Primary Cashu mint accepted by dvmkit DVMs",
-    url: "https://mint.coinos.io",
-  },
-  {
-    name: "Voltz Mint",
-    description: "Fallback Cashu mint accepted by dvmkit DVMs",
-    url: "https://mint.lnvoltz.com",
+    name: "macadamia",
+    description: "Cashu mint accepted by dvmkit's first-party DVMs",
+    url: "https://mint.macadamia.cash",
   },
 ];
